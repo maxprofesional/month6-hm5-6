@@ -1,7 +1,4 @@
-
-export const AuthPage = () => { 
-
-    return (
-        <div>Auth</div>
-    )
-}
+import { Button, Checkbox, Form, Input } from "antd";
+export const AuthPage = () => {
+  return <div>FORM</div>;
+};

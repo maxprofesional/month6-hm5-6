@@ -40,3 +40,15 @@
 .read-the-docs {
   color: #888;
 }
+.no-hover-btn {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.no-hover-btn:hover,
+.no-hover-btn:focus,
+.no-hover-btn:active {
+  background: transparent !important;
+  color: blue !important; /* чтобы цвет не менялся */
+}
